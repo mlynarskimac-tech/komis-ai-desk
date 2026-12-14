@@ -289,6 +289,12 @@ Zrzuty ekranu znajdują się w folderze [`docs/`](docs/).
 | Wynik `POST /api/inquiries/{id}/analyze/` | `docs/analyze.png` |
 | Panel admina: lista zapytań z filtrami | `docs/admin.png` |
 
+![Swagger: lista endpointów](docs/swagger.png)
+
+![Wynik analizy AI](docs/analyze.png)
+
+![Panel admina](docs/admin.png)
+
 ## 8. Możliwe rozszerzenia
 
 - **Redis + RQ (kolejka zadań w tle)** – analiza AI w tle zamiast w trakcie zapytania HTTP;
