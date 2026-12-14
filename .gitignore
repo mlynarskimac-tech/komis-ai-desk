@@ -1,0 +1,11 @@
+# Środowisko wirtualne
+.venv/
+# Sekrety - NIGDY do repozytorium
+.env
+# Lokalna baza danych
+db.sqlite3
+# Pliki tymczasowe Pythona i narzędzi
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/

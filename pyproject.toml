@@ -1,0 +1,16 @@
+# Konfiguracja narzędzi: Ruff (lint + formatowanie) i pytest.
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+# Migracje generuje Django automatycznie - nie poprawiamy ich ręcznie.
+extend-exclude = ["*/migrations/*"]
+
+[tool.ruff.lint]
+# E/W: styl PEP 8, F: błędy (np. nieużywane importy), I: kolejność importów,
+# B: typowe pułapki, UP: nowoczesna składnia Pythona
+select = ["E", "W", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings"
+python_files = ["test_*.py"]

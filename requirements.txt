@@ -1,0 +1,14 @@
+# Aplikacja
+Django==6.1.4
+djangorestframework==3.18.3
+djangorestframework-simplejwt==5.5.1
+django-filter==26.2
+drf-spectacular==0.30.0
+python-dotenv==1.2.4
+pydantic==2.14.4
+anthropic==2.20.0
+
+# Testy i jakość kodu
+pytest==9.2.0
+pytest-django==4.14.0
+ruff==0.17.7
